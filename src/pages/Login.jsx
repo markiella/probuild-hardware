@@ -66,23 +66,6 @@ const Login = () => {
             <p className="text-gray-400">Sign in to your ProBuild account</p>
           </motion.div>
 
-          {/* Demo Credentials */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="bg-primary/10 border border-primary/30 rounded-xl p-4 mb-6"
-          >
-            <h3 className="text-primary font-bold text-sm mb-2 flex items-center">
-              <User className="w-4 h-4 mr-2" />
-              Demo Credentials
-            </h3>
-            <div className="text-sm text-gray-300 space-y-1">
-              <p><strong>Admin:</strong> admin@probuild.com / admin123</p>
-              <p><strong>Customer:</strong> customer@example.com / customer123</p>
-            </div>
-          </motion.div>
-
           {/* Login Form */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
